@@ -8,12 +8,14 @@ Original file is located at
 """
 
 student_name = input("Enter student name: ")
+student_course = input("Enter student course: ")
 total_classes = int(input("Enter total classes held: "))
 classes_attended = int(input("Enter classes attended: "))
 
 attendance_percentage = (classes_attended / total_classes) * 100
 
 print("\nStudent Name:", student_name)
+Print("\nStudent Course:", student_course)
 print("Attendance Percentage:", round(attendance_percentage, 2), "%")
 
 if attendance_percentage >= 75:
